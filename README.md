@@ -1,5 +1,5 @@
 # DELUXE AI ART · Video Intelligence Studio
-
+![DELUXE Video Intelligence Studio](./deluxe-studio.png)
 Understands any video, shot by shot. Load a video, press **Analyze video**, and get:
 
 - a **timeline** of every shot, with a picture for each
