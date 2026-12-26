@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DELUXE AI ART · Video Intelligence Studio</title>
+<link rel="stylesheet" href="web/app.css"></head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="logo"></div>
+    <div><h1>DELUXE AI ART · Video Intelligence</h1><small>ANALYSE ANY VIDEO, SHOT BY SHOT</small></div>
+    <div class="chips" id="chips"></div>
+  </header>
+  <div class="grid">
+    <aside class="side">
+      <section class="card">
+        <h2><i>1</i> Video</h2>
+        <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose a video file">
+          <div class="play-ico"></div>
+          <div><b id="drop-title">Choose or drop a video</b><p id="drop-sub">MP4 · MOV · WEBM · MKV · AVI</p></div>
+        </div>
+        <input type="file" id="file" accept="video/*,.mkv,.avi,.m4v" hidden>
+        <label class="lab" for="inputvid">Or use a video from your ComfyUI input folder</label>
+        <select id="inputvid"><option value="">—</option></select>
+        <div class="facts" id="facts">No video chosen yet.</div>
+      </section>
+      <section class="card">
+        <h2><i>2</i> What matters</h2>
+        <div class="modes" id="modes">
+          <label class="mode on"><input type="radio" name="mode" value="deep" checked><span><b>Deep analysis</b><small>Subjects, actions, setting, camera</small></span></label>
+          <label class="mode"><input type="radio" name="mode" value="quick"><span><b>Quick scan</b><small>Short overview of every shot</small></span></label>
+          <label class="mode"><input type="radio" name="mode" value="director"><span><b>Director mode</b><small>Framing, angles, positions</small></span></label>
+          <label class="mode"><input type="radio" name="mode" value="motion"><span><b>Motion and camera</b><small>Movement over appearance</small></span></label>
+        </div>
+      </section>
+      <section class="card">
+        <h2><i>3</i> Vision model</h2>
+        <select id="model" aria-label="Vision model"></select>
+        <p class="hint" id="model-hint"></p>
+        <details class="adv"><summary>More settings</summary>
+          <label class="lab" for="frames">Pictures the model sees per shot</label>
+          <select id="frames"><option value="2">2 · fast</option><option value="4" selected>4 · balanced</option><option value="6">6 · detailed</option><option value="8">8 · maximum</option></select>
+          <div class="pair"><label>Cut sensitivity<input type="number" id="sens" min="0" max="1" step="0.05" value="0.5"></label>
+          <label>Longest shot (s)<input type="number" id="maxshot" min="2" max="120" step="1" value="10"></label></div>
+          <label class="lab" for="focus">Look closely at (optional)</label>
+          <input type="text" id="focus" placeholder="for example: hands and objects">
+        </details>
+        <button class="go" id="go" disabled>▶ Analyze video</button>
+        <div class="prog" id="prog" hidden><div class="prow"><span id="stage">Starting…</span><b id="pct">0%</b></div><div class="track"><div id="fill"></div></div>
+          <div class="brow"><button id="stop" class="ghost">Stop</button></div></div>
+        <div class="note" id="note" role="status" aria-live="polite"></div>
+      </section>
+      <section class="card" id="runs-card" hidden><h2>Earlier analyses</h2><div id="runs"></div></section>
+    </aside>
+    <main class="main" id="main">
+      <div class="empty"><b>Your analysis appears here</b><p>Choose a video on the left, pick a vision model and press <em>Analyze video</em>.<br>You will get a timeline of shots, a description of every shot, a storyboard text and one prompt per shot.</p></div>
+    </main>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="web/app.js" defer></script>
+</body></html>

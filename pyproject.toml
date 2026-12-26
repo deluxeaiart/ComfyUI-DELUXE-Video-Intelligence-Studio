@@ -1,0 +1,7 @@
+[project]
+name = "comfyui-deluxe-video-intelligence-studio"
+description = "Analyse any video shot by shot inside one ComfyUI node: cuts, descriptions, storyboard text and prompts."
+version = "1.0.0"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []

@@ -1,0 +1,65 @@
+{
+  "id": "7d3c1c1e-5a0b-4f7e-9a53-0d1e2f3a4b5c",
+  "revision": 0,
+  "last_node_id": 2,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "DeluxeVIStudio",
+      "pos": [
+        40,
+        150
+      ],
+      "size": [
+        1180,
+        980
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "DeluxeVIStudio"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 2,
+      "type": "Note",
+      "pos": [
+        40,
+        20
+      ],
+      "size": [
+        1180,
+        100
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "Video Intelligence Studio: 1) choose a video, 2) choose what matters, 3) choose your Qwen3-VL file (models/text_encoders), 4) press Analyze video. No queue needed: the studio works inside the node."
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8,
+      "offset": [
+        0,
+        0
+      ]
+    }
+  },
+  "version": 0.4
+}
